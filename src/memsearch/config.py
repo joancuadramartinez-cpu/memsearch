@@ -601,7 +601,7 @@ def resolve_config(
         warnings.warn(
             "[compact] config section is deprecated. "
             "Move LLM settings to [llm] and prompt settings to [prompts]. "
-            "See https://memsearch.dev/configuration for details.",
+            "See https://zilliztech.github.io/memsearch/home/configuration/ for details.",
             DeprecationWarning,
             stacklevel=2,
         )
